@@ -1,0 +1,2 @@
+Lo que quiero aprender es que saber Usar MYSql para poder crear mi propia base de datos y ademas Linkear eso en Visual studio ademas de saber usar 
+mas funciones que ayuden a nuestros pogramas mas sencillos y que sepa mas concimiento 
